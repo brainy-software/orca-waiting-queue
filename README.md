@@ -1,5 +1,7 @@
 # Waiting Queue for Orca
 
+**English** | [日本語](README.ja.md)
+
 See every agent session that is **waiting for you**, in one place. Orca plugin.
 
 When you run many agent sessions (Claude Code, Codex and others) across several projects and machines, it is hard to tell which session is asking you a question or waiting for a permission. Waiting Queue lists them in a sidebar panel and counts them in the status bar.
