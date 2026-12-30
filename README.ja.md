@@ -2,9 +2,17 @@
 
 [English](README.md) | **日本語**
 
+[![version](https://img.shields.io/github/v/tag/brainy-software/orca-waiting-queue?label=version)](https://github.com/brainy-software/orca-waiting-queue/tags) [![license: MIT](https://img.shields.io/github/license/brainy-software/orca-waiting-queue)](LICENSE) [![stars](https://img.shields.io/github/stars/brainy-software/orca-waiting-queue)](https://github.com/brainy-software/orca-waiting-queue/stargazers) ![Orca 1.4.248 or later](https://img.shields.io/badge/Orca-1.4.248%2B-informational)
+
 あなたの返事を**待っているエージェントのセッション**を、1か所で見られる Orca のプラグインです。
 
 複数のプロジェクト・複数のマシンで、たくさんのエージェント（Claude Code・Codex など）のセッションを動かしていると、どのセッションが質問をしているのか、許可を待っているのかが分かりにくくなります。このプラグインは、それらをサイドバーのパネルに並べ、ステータスバーに件数を出します。
+
+![待っているセッションが、古い順に並ぶパネル](assets/panel.png)
+
+![ステータスバーの件数](assets/statusbar.png)
+
+*画面は、架空のセッションの例です。*
 
 - **サイドバーのパネル「Waiting」**: 待っているセッションを1行ずつ。プロジェクト名・セッション名・待っている時間・マシン名・質問の1行目（最大120文字）。
 - **ステータスバーの件数**: 「Waiting 3」（日本語の Orca では「質問待ち 3」）。待っているものがあると、警告の表示になります。

@@ -2,9 +2,17 @@
 
 **English** | [日本語](README.ja.md)
 
+[![version](https://img.shields.io/github/v/tag/brainy-software/orca-waiting-queue?label=version)](https://github.com/brainy-software/orca-waiting-queue/tags) [![license: MIT](https://img.shields.io/github/license/brainy-software/orca-waiting-queue)](LICENSE) [![stars](https://img.shields.io/github/stars/brainy-software/orca-waiting-queue)](https://github.com/brainy-software/orca-waiting-queue/stargazers) ![Orca 1.4.248 or later](https://img.shields.io/badge/Orca-1.4.248%2B-informational)
+
 See every agent session that is **waiting for you**, in one place. Orca plugin.
 
 When you run many agent sessions (Claude Code, Codex and others) across several projects and machines, it is hard to tell which session is asking you a question or waiting for a permission. Waiting Queue lists them in a sidebar panel and counts them in the status bar.
+
+![The panel lists the sessions that are waiting for you, oldest first](assets/panel.png)
+
+![The status bar counter](assets/statusbar.png)
+
+*The screenshots show invented sessions, with Orca set to Japanese. The interface is English by default.*
 
 - **Sidebar panel "Waiting"**: one row per waiting session with the project, the session name, how long it has been waiting, the machine, and the first line of the question (up to 120 characters).
 - **Status bar counter**: "Waiting 3". Shown as a warning when something is waiting.

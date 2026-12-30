@@ -2,23 +2,43 @@
   "manifestVersion": 2,
   "id": "waiting-queue",
   "name": "Waiting Queue",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Shows every agent session that is waiting for you (questions and permission prompts) in one sidebar panel and a status bar counter, across this Mac and the Orca servers you have paired.",
-  "author": { "name": "Brainy Software LLC" },
+  "author": {
+    "name": "Brainy Software LLC"
+  },
   "license": "MIT",
   "repository": "https://github.com/brainy-software/orca-waiting-queue",
   "homepage": "https://github.com/brainy-software/orca-waiting-queue",
-  "engines": { "orca": ">=1.4.248" },
+  "engines": {
+    "orca": ">=1.4.248"
+  },
   "execution": "trusted-worker",
   "pluginApi": 1,
   "main": "src/worker.ts",
   "contributes": {
     "panels": [
-      { "id": "waiting", "title": "Waiting", "icon": "bell", "entry": "src/panel.tsx", "ui": "components" }
+      {
+        "id": "waiting",
+        "title": "Waiting",
+        "icon": "bell",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
     ],
     "statusBarItems": [
-      { "id": "waiting-count", "text": "Waiting 0", "icon": "bell", "tone": "neutral", "tooltip": "Sessions waiting for you" }
+      {
+        "id": "waiting-count",
+        "text": "Waiting 0",
+        "icon": "bell",
+        "tone": "neutral",
+        "tooltip": "Sessions waiting for you"
+      }
     ]
   },
-  "capabilities": [{ "kind": "storage:own" }]
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    }
+  ]
 }
